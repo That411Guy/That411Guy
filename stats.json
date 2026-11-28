@@ -1,7 +1,7 @@
 {
-  "total_repos_analyzed": 153,
+  "total_repos_analyzed": 154,
   "total_lines_added": 2266383,
-  "total_commits": 4887,
+  "total_commits": 4889,
   "languages": [
     {
       "name": "TypeScript",
@@ -1318,6 +1318,12 @@
     "NexLink-Core-LLC/Spire-Sprint-butter": {
       "last_sha": "daebcd56f30d0528ba9a21946e7f5757d5363266",
       "total_commits": 1,
+      "total_lines": 0,
+      "lang_lines": {}
+    },
+    "NexLink-Core-LLC/Horde-Shift": {
+      "last_sha": "331a64e0a2e9bdc4868faf866a1872c6f272d193",
+      "total_commits": 2,
       "total_lines": 0,
       "lang_lines": {}
     }
