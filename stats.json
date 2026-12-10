@@ -1,12 +1,12 @@
 {
   "total_repos_analyzed": 158,
-  "total_lines_added": 2304925,
-  "total_commits": 4960,
+  "total_lines_added": 2308353,
+  "total_commits": 4962,
   "languages": [
     {
       "name": "TypeScript",
       "lines_added": 1016872,
-      "percentage": 44.2,
+      "percentage": 44.1,
       "color": "#3178c6"
     },
     {
@@ -17,8 +17,8 @@
     },
     {
       "name": "Python",
-      "lines_added": 274959,
-      "percentage": 12.0,
+      "lines_added": 278387,
+      "percentage": 12.1,
       "color": "#3572A5"
     },
     {
@@ -1351,11 +1351,11 @@
       }
     },
     "NexLink-Core-LLC/PoT-RE-S": {
-      "last_sha": "947a5b6497b99b44a7457eb55a721a0e52edbd1c",
-      "total_commits": 3,
-      "total_lines": 6593,
+      "last_sha": "219156326078644dce209135436a21f1b58e94e5",
+      "total_commits": 5,
+      "total_lines": 10021,
       "lang_lines": {
-        "Python": 6538,
+        "Python": 9966,
         "Java": 55
       }
     }
