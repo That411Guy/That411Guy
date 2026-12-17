@@ -1,11 +1,11 @@
 {
   "total_repos_analyzed": 158,
-  "total_lines_added": 2336173,
-  "total_commits": 5007,
+  "total_lines_added": 2338146,
+  "total_commits": 5011,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 1042413,
+      "lines_added": 1044369,
       "percentage": 44.7,
       "color": "#3178c6"
     },
@@ -36,7 +36,7 @@
     {
       "name": "Dart",
       "lines_added": 47826,
-      "percentage": 2.1,
+      "percentage": 2.0,
       "color": "#00B4AB"
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "name": "SQL",
-      "lines_added": 11828,
+      "lines_added": 11845,
       "percentage": 0.5,
       "color": "#e38c00"
     },
@@ -490,12 +490,12 @@
       }
     },
     "NexLink-Core-LLC/Nexus-Panel": {
-      "last_sha": "7b8915235f5f5d0444b4163cdf9f5f168410f623",
-      "total_commits": 265,
-      "total_lines": 246043,
+      "last_sha": "80ddae93ae955c55d107fe1a6e3d611f818febc8",
+      "total_commits": 269,
+      "total_lines": 248016,
       "lang_lines": {
-        "TypeScript": 241625,
-        "SQL": 3312,
+        "TypeScript": 243581,
+        "SQL": 3329,
         "JavaScript": 1099,
         "Shell": 7
       }
