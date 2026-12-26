@@ -1,12 +1,12 @@
 {
   "total_repos_analyzed": 158,
-  "total_lines_added": 2346133,
-  "total_commits": 5087,
+  "total_lines_added": 2348786,
+  "total_commits": 5093,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 1051647,
-      "percentage": 44.9,
+      "lines_added": 1054227,
+      "percentage": 45.0,
       "color": "#3178c6"
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "name": "SQL",
-      "lines_added": 11963,
+      "lines_added": 12036,
       "percentage": 0.5,
       "color": "#e38c00"
     },
@@ -490,12 +490,12 @@
       }
     },
     "NexLink-Core-LLC/Nexus-Panel": {
-      "last_sha": "b2a6bc44eff556336a63c20ab86c0e761c5059f5",
-      "total_commits": 282,
-      "total_lines": 251476,
+      "last_sha": "1e9fbef65960737c21ec328da002f367b5d2b746",
+      "total_commits": 283,
+      "total_lines": 252350,
       "lang_lines": {
-        "TypeScript": 246982,
-        "SQL": 3388,
+        "TypeScript": 247784,
+        "SQL": 3460,
         "JavaScript": 1099,
         "Shell": 7
       }
@@ -529,11 +529,11 @@
       }
     },
     "NexLink-Core-LLC/NLC-Website": {
-      "last_sha": "956c78770593b51b28dbdc5c210ca14a88911a80",
-      "total_commits": 211,
-      "total_lines": 6423,
+      "last_sha": "5c146af8f643caadf140b96a5119ed9eb19fc8e8",
+      "total_commits": 213,
+      "total_lines": 6873,
       "lang_lines": {
-        "TypeScript": 5788,
+        "TypeScript": 6238,
         "JavaScript": 576,
         "SQL": 59
       }
@@ -1099,11 +1099,11 @@
       "lang_lines": {}
     },
     "NexLink-Core-LLC/PoT-Server-Logs-Checker": {
-      "last_sha": "4413092efbc74910f9696396c50112b2c8a3cc12",
-      "total_commits": 19,
-      "total_lines": 8566,
+      "last_sha": "f49eb60db1cb4588b6ae7b4d64e6aa4a7a172951",
+      "total_commits": 21,
+      "total_lines": 9410,
       "lang_lines": {
-        "TypeScript": 8436,
+        "TypeScript": 9280,
         "SQL": 130
       }
     },
@@ -1236,12 +1236,12 @@
       }
     },
     "NexLink-Core-LLC/Movie-TvShow-Request-Dashboard": {
-      "last_sha": "08c02055d1678f65d86b935895e30d9a0a9c3b58",
-      "total_commits": 49,
-      "total_lines": 20853,
+      "last_sha": "d19621314ce18fc4ff99da3be538a2e6e0834306",
+      "total_commits": 50,
+      "total_lines": 21338,
       "lang_lines": {
-        "SQL": 110,
-        "TypeScript": 20690,
+        "SQL": 111,
+        "TypeScript": 21174,
         "JavaScript": 53
       }
     },
