@@ -1,12 +1,12 @@
 {
   "total_repos_analyzed": 159,
-  "total_lines_added": 2350486,
-  "total_commits": 5109,
+  "total_lines_added": 2353178,
+  "total_commits": 5118,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 1054359,
-      "percentage": 44.9,
+      "lines_added": 1056642,
+      "percentage": 45.0,
       "color": "#3178c6"
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "name": "Python",
-      "lines_added": 281811,
+      "lines_added": 282176,
       "percentage": 12.0,
       "color": "#3572A5"
     },
@@ -53,7 +53,7 @@
     },
     {
       "name": "SQL",
-      "lines_added": 12036,
+      "lines_added": 12080,
       "percentage": 0.5,
       "color": "#e38c00"
     },
@@ -490,12 +490,12 @@
       }
     },
     "NexLink-Core-LLC/Nexus-Panel": {
-      "last_sha": "fd40f0747c0b2bad7b42bbfda31d0da07743c794",
-      "total_commits": 285,
-      "total_lines": 252482,
+      "last_sha": "31974cfa85658f85138ecc0d84841a9e0f92d30b",
+      "total_commits": 291,
+      "total_lines": 254809,
       "lang_lines": {
-        "TypeScript": 247916,
-        "SQL": 3460,
+        "TypeScript": 250199,
+        "SQL": 3504,
         "JavaScript": 1099,
         "Shell": 7
       }
@@ -1362,11 +1362,11 @@
       }
     },
     "NexLink-Core-LLC/PoT-Map-Render": {
-      "last_sha": "2a6887f8309d66e9410f6abd8a16b3d475864b1d",
-      "total_commits": 8,
-      "total_lines": 1568,
+      "last_sha": "f91ba157648bcf9dd327739130be1715866ceb72",
+      "total_commits": 11,
+      "total_lines": 1933,
       "lang_lines": {
-        "Python": 1413,
+        "Python": 1778,
         "C#": 102,
         "C": 53
       }
