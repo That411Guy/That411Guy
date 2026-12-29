@@ -1,11 +1,11 @@
 {
   "total_repos_analyzed": 160,
-  "total_lines_added": 2353773,
-  "total_commits": 5124,
+  "total_lines_added": 2353924,
+  "total_commits": 5128,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 1057237,
+      "lines_added": 1057388,
       "percentage": 45.0,
       "color": "#3178c6"
     },
@@ -529,11 +529,11 @@
       }
     },
     "NexLink-Core-LLC/NLC-Website": {
-      "last_sha": "0eb4644968827266d11660b1c654c82cae7e6253",
-      "total_commits": 215,
-      "total_lines": 6873,
+      "last_sha": "0dd097be0cf37c2369e777434589584bd44b5bd9",
+      "total_commits": 218,
+      "total_lines": 7009,
       "lang_lines": {
-        "TypeScript": 6238,
+        "TypeScript": 6374,
         "JavaScript": 576,
         "SQL": 59
       }
@@ -1126,11 +1126,11 @@
       }
     },
     "NexLink-Core-LLC/Lumpy-Worksheets": {
-      "last_sha": "edd032ec4f4be7a4286338d71857c80313787491",
-      "total_commits": 29,
-      "total_lines": 9607,
+      "last_sha": "c7a45b7d97fc8ef7c7492fbcc0794ed25cc35150",
+      "total_commits": 30,
+      "total_lines": 9622,
       "lang_lines": {
-        "TypeScript": 9607
+        "TypeScript": 9622
       }
     },
     "NexLink-Core-LLC/NLC-WHMCS-Ticket-bot": {

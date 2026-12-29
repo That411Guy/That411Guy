@@ -18,7 +18,7 @@
     <circle cx="6" cy="8" r="6" fill="#3178c6"/>
     <text x="18" y="12" class="lang-name">TypeScript</text>
     <rect x="0" y="20" width="300" height="10" class="bar-bg" rx="5"/>
-    <rect x="0" y="20" width="135.84066134561323" height="10" fill="#3178c6" rx="5"/>
+    <rect x="0" y="20" width="135.85127709444043" height="10" fill="#3178c6" rx="5"/>
     <text x="315" y="14" class="lang-stats">1.1M lines</text>
     <text x="315" y="30" class="lang-stats" style="fill: #58a6ff;">45.3%</text>
   </g>
@@ -27,7 +27,7 @@
     <circle cx="6" cy="8" r="6" fill="#f1e05a"/>
     <text x="18" y="12" class="lang-name">JavaScript</text>
     <rect x="0" y="20" width="300" height="10" class="bar-bg" rx="5"/>
-    <rect x="0" y="20" width="88.90275115252373" height="10" fill="#f1e05a" rx="5"/>
+    <rect x="0" y="20" width="88.8970020475138" height="10" fill="#f1e05a" rx="5"/>
     <text x="315" y="14" class="lang-stats">691.9k lines</text>
     <text x="315" y="30" class="lang-stats" style="fill: #58a6ff;">29.6%</text>
   </g>
@@ -36,7 +36,7 @@
     <circle cx="6" cy="8" r="6" fill="#3572A5"/>
     <text x="18" y="12" class="lang-name">Python</text>
     <rect x="0" y="20" width="300" height="10" class="bar-bg" rx="5"/>
-    <rect x="0" y="20" width="36.25580116460146" height="10" fill="#3572A5" rx="5"/>
+    <rect x="0" y="20" width="36.2534565981464" height="10" fill="#3572A5" rx="5"/>
     <text x="315" y="14" class="lang-stats">282.2k lines</text>
     <text x="315" y="30" class="lang-stats" style="fill: #58a6ff;">12.1%</text>
   </g>
@@ -45,7 +45,7 @@
     <circle cx="6" cy="8" r="6" fill="#f34b7d"/>
     <text x="18" y="12" class="lang-name">C++</text>
     <rect x="0" y="20" width="300" height="10" class="bar-bg" rx="5"/>
-    <rect x="0" y="20" width="13.366063122838215" height="10" fill="#f34b7d" rx="5"/>
+    <rect x="0" y="20" width="13.365198775003458" height="10" fill="#f34b7d" rx="5"/>
     <text x="315" y="14" class="lang-stats">104.0k lines</text>
     <text x="315" y="30" class="lang-stats" style="fill: #58a6ff;">4.5%</text>
   </g>
@@ -54,7 +54,7 @@
     <circle cx="6" cy="8" r="6" fill="#00ADD8"/>
     <text x="18" y="12" class="lang-name">Go</text>
     <rect x="0" y="20" width="300" height="10" class="bar-bg" rx="5"/>
-    <rect x="0" y="20" width="10.475759740560099" height="10" fill="#00ADD8" rx="5"/>
+    <rect x="0" y="20" width="10.475082300975535" height="10" fill="#00ADD8" rx="5"/>
     <text x="315" y="14" class="lang-stats">81.5k lines</text>
     <text x="315" y="30" class="lang-stats" style="fill: #58a6ff;">3.5%</text>
   </g>
@@ -63,7 +63,7 @@
     <circle cx="6" cy="8" r="6" fill="#00B4AB"/>
     <text x="18" y="12" class="lang-name">Dart</text>
     <rect x="0" y="20" width="300" height="10" class="bar-bg" rx="5"/>
-    <rect x="0" y="20" width="6.1449944236867395" height="10" fill="#00B4AB" rx="5"/>
+    <rect x="0" y="20" width="6.144597043203355" height="10" fill="#00B4AB" rx="5"/>
     <text x="315" y="14" class="lang-stats">47.8k lines</text>
     <text x="315" y="30" class="lang-stats" style="fill: #58a6ff;">2.0%</text>
   </g>
@@ -72,7 +72,7 @@
     <circle cx="6" cy="8" r="6" fill="#178600"/>
     <text x="18" y="12" class="lang-name">C#</text>
     <rect x="0" y="20" width="300" height="10" class="bar-bg" rx="5"/>
-    <rect x="0" y="20" width="5.054144202946966" height="10" fill="#178600" rx="5"/>
+    <rect x="0" y="20" width="5.0538173648527405" height="10" fill="#178600" rx="5"/>
     <text x="315" y="14" class="lang-stats">39.3k lines</text>
     <text x="315" y="30" class="lang-stats" style="fill: #58a6ff;">1.7%</text>
   </g>
@@ -81,7 +81,7 @@
     <circle cx="6" cy="8" r="6" fill="#89e051"/>
     <text x="18" y="12" class="lang-name">Shell</text>
     <rect x="0" y="20" width="300" height="10" class="bar-bg" rx="5"/>
-    <rect x="0" y="20" width="3.9598248472295743" height="10" fill="#89e051" rx="5"/>
+    <rect x="0" y="20" width="3.9595687758642617" height="10" fill="#89e051" rx="5"/>
     <text x="315" y="14" class="lang-stats">30.8k lines</text>
     <text x="315" y="30" class="lang-stats" style="fill: #58a6ff;">1.3%</text>
   </g>
