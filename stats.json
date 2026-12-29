@@ -1,18 +1,18 @@
 {
-  "total_repos_analyzed": 159,
-  "total_lines_added": 2353178,
-  "total_commits": 5119,
+  "total_repos_analyzed": 160,
+  "total_lines_added": 2353773,
+  "total_commits": 5123,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 1056642,
+      "lines_added": 1057237,
       "percentage": 45.0,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
       "lines_added": 691923,
-      "percentage": 29.5,
+      "percentage": 29.4,
       "color": "#f1e05a"
     },
     {
@@ -529,8 +529,8 @@
       }
     },
     "NexLink-Core-LLC/NLC-Website": {
-      "last_sha": "5c146af8f643caadf140b96a5119ed9eb19fc8e8",
-      "total_commits": 213,
+      "last_sha": "0eb4644968827266d11660b1c654c82cae7e6253",
+      "total_commits": 215,
       "total_lines": 6873,
       "lang_lines": {
         "TypeScript": 6238,
@@ -1126,11 +1126,11 @@
       }
     },
     "NexLink-Core-LLC/Lumpy-Worksheets": {
-      "last_sha": "d0756fa962d08e4fb9c8002b63bc6d07cc67c5ff",
-      "total_commits": 28,
-      "total_lines": 9012,
+      "last_sha": "edd032ec4f4be7a4286338d71857c80313787491",
+      "total_commits": 29,
+      "total_lines": 9607,
       "lang_lines": {
-        "TypeScript": 9012
+        "TypeScript": 9607
       }
     },
     "NexLink-Core-LLC/NLC-WHMCS-Ticket-bot": {
@@ -1370,6 +1370,12 @@
         "C#": 102,
         "C": 53
       }
+    },
+    "That411Guy/NLC-News-Bot": {
+      "last_sha": "ea864fefd173b66fb9111e98096272d54d445102",
+      "total_commits": 1,
+      "total_lines": 0,
+      "lang_lines": {}
     }
   }
 }
