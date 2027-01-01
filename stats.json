@@ -1,7 +1,7 @@
 {
   "total_repos_analyzed": 160,
-  "total_lines_added": 2354184,
-  "total_commits": 5148,
+  "total_lines_added": 2354239,
+  "total_commits": 5154,
   "languages": [
     {
       "name": "TypeScript",
@@ -47,7 +47,7 @@
     },
     {
       "name": "Shell",
-      "lines_added": 30831,
+      "lines_added": 30886,
       "percentage": 1.3,
       "color": "#89e051"
     },
@@ -529,13 +529,14 @@
       }
     },
     "NexLink-Core-LLC/NLC-Website": {
-      "last_sha": "b350b71bde8dbc3f14e332713e16c47114f48b8e",
-      "total_commits": 220,
-      "total_lines": 7009,
+      "last_sha": "89994697ed055730e7581574f3e76daf5e6f148c",
+      "total_commits": 225,
+      "total_lines": 7064,
       "lang_lines": {
         "TypeScript": 6374,
         "JavaScript": 576,
-        "SQL": 59
+        "SQL": 59,
+        "Shell": 55
       }
     },
     "GameServersHub-LLC/PoT-Mod-Notifier": {
@@ -571,8 +572,8 @@
       "lang_lines": {}
     },
     "NexLink-Core-LLC/PoT-Guides": {
-      "last_sha": "b6209e7c9aa962a9550ffeaa92dda2ce8d57af0a",
-      "total_commits": 8,
+      "last_sha": "41669751355e9baacadfedb60a89afa4dfbae04e",
+      "total_commits": 9,
       "total_lines": 0,
       "lang_lines": {}
     },
