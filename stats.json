@@ -1,18 +1,18 @@
 {
   "total_repos_analyzed": 160,
-  "total_lines_added": 2354239,
-  "total_commits": 5156,
+  "total_lines_added": 2354927,
+  "total_commits": 5160,
   "languages": [
     {
       "name": "TypeScript",
-      "lines_added": 1057636,
+      "lines_added": 1057740,
       "percentage": 45.0,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "lines_added": 691923,
-      "percentage": 29.4,
+      "lines_added": 692507,
+      "percentage": 29.5,
       "color": "#f1e05a"
     },
     {
@@ -509,14 +509,14 @@
       }
     },
     "NexLink-Core-LLC/Query-Bot-Public": {
-      "last_sha": "749c2bfac330436960f515d5e9558e1f8ce4a483",
-      "total_commits": 111,
-      "total_lines": 74036,
+      "last_sha": "52c4635ecd6beffdd66194f8b619d814bc5a0f02",
+      "total_commits": 112,
+      "total_lines": 74724,
       "lang_lines": {
-        "JavaScript": 59599,
+        "JavaScript": 60183,
         "Shell": 59,
         "SQL": 616,
-        "TypeScript": 13762
+        "TypeScript": 13866
       }
     },
     "NexLink-Core-LLC/Mod-Tracker-PoT": {
@@ -529,8 +529,8 @@
       }
     },
     "NexLink-Core-LLC/NLC-Website": {
-      "last_sha": "91d5cd2211fa609d559332324f2393eba56ee4a5",
-      "total_commits": 226,
+      "last_sha": "9bf5d7d1296b56d151bf0b434663ce0cb1144690",
+      "total_commits": 228,
       "total_lines": 7064,
       "lang_lines": {
         "TypeScript": 6374,
@@ -572,8 +572,8 @@
       "lang_lines": {}
     },
     "NexLink-Core-LLC/PoT-Guides": {
-      "last_sha": "41669751355e9baacadfedb60a89afa4dfbae04e",
-      "total_commits": 9,
+      "last_sha": "f5e44007202399d94c07a452c2efe2cad5f22669",
+      "total_commits": 10,
       "total_lines": 0,
       "lang_lines": {}
     },
