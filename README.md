@@ -203,8 +203,8 @@
 
 <!-- Auto-updated by github-activity-readme. Uses the built-in GITHUB_TOKEN; no extra secrets needed. -->
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#5](https://github.com/NexLink-Core-LLC/PoT-Guides/issues/5) in [NexLink-Core-LLC/PoT-Guides](https://github.com/NexLink-Core-LLC/PoT-Guides)
-2. 🔓 Reopened issue [#5](https://github.com/NexLink-Core-LLC/PoT-Guides/issues/5) in [NexLink-Core-LLC/PoT-Guides](https://github.com/NexLink-Core-LLC/PoT-Guides)
+1. ℹ️ Labeled issue [#8](https://github.com/NexLink-Core-LLC/PoT-Guides/issues/8) in [NexLink-Core-LLC/PoT-Guides](https://github.com/NexLink-Core-LLC/PoT-Guides)
+2. 🔒 Closed issue [#5](https://github.com/NexLink-Core-LLC/PoT-Guides/issues/5) in [NexLink-Core-LLC/PoT-Guides](https://github.com/NexLink-Core-LLC/PoT-Guides)
 <!--END_SECTION:activity-->
 
 ---
